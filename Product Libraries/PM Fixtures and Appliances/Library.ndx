@@ -69,4 +69,9 @@
   <Node Name="Bosch SHV9PCM3N Dishwasher 24" ID="154" ParentID="19" IsFolder="False" Expanded="False" />
   <Node Name="Wolf DO3050PE Double Oven 30" ID="155" ParentID="12" IsFolder="False" Expanded="False" />
   <Node Name="Wolf MD30PE Microwave Drawer 30" ID="156" ParentID="12" IsFolder="False" Expanded="False" />
+  <Node Name="Fisher Paykel OB30SDPTDB1 Wall Oven 30" ID="157" ParentID="12" IsFolder="False" Expanded="False" />
+  <Node Name="Fisher Paykel RS36A80J1 N Refrigerator 36" ID="158" ParentID="13" IsFolder="False" Expanded="False" />
+  <Node Name="Fisher Paykel DW24UT2I2 Dishwasher 24" ID="159" ParentID="19" IsFolder="False" Expanded="False" />
+  <Node Name="Fisher Paykel CI365DTB4 Induction Cooktop 36" ID="160" ParentID="11" IsFolder="False" Expanded="False" />
+  <Node Name="LG MK2030NBD Microwave Trim Kit 30" ID="161" ParentID="12" IsFolder="False" Expanded="False" />
 </ProductLibrary>

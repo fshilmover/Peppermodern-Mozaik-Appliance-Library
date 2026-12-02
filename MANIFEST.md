@@ -1,6 +1,6 @@
 # Product Manifest
 
-57 products, 11 categories, 18 brands.
+62 products, 11 categories, 20 brands.
 
 Dimensions are the product Width × Height × Depth stored in the `.moz`, in millimeters,
 taken from the manufacturer's spec sheet — or, for a manufacturer's own 3D model, the
@@ -25,8 +25,10 @@ name; per-file sources and verification notes in [specs/SOURCES.md](specs/SOURCE
 | Product | Category | W × H × D (mm) | Model source | Spec sheet |
 |---|---|---|---|---|
 | Bosch NITP660UC Induction Cooktop 36 | Cooktops + Rangetops | 940 × 86.94 × 540 | authored from spec (SketchUp script); origin at the countertop top; the see-through box under the glass is the cut-out keep-clear zone, not the body | ✓ |
+| Fisher Paykel CI365DTB4 Induction Cooktop 36 | Cooktops + Rangetops | 899 × 86 × 530 | authored from spec (SketchUp script); origin at the countertop top; the box under the glass is the printed 80 mm depth below the counter, including the junction box | ✓ |
 | Fulgor F6IRT485GS1 Rangetop 48 | Cooktops + Rangetops | 1216 × 187 × 743.8 | manufacturer model (vendor 3D files, repackaged) | ✓ |
 | Bosch SHV9PCM3N Dishwasher 24 | Dishwashers | 598 × 860 × 585 | authored from spec (SketchUp script), measured details from Bosch's CAD file; no panel or handle; drawn at the lowest height | ✓ |
+| Fisher Paykel DW24UT2I2 Dishwasher 24 | Dishwashers | 597 × 857 × 554 | authored from spec (SketchUp script), measured details from Fisher & Paykel's 2D CAD file; no panel or handle; drawn at the lowest height | ✓ |
 | Miele G 5006 U Dishwasher 24 | Dishwashers | 598 × 845 × 573 | manufacturer model (miele.ca CAD/BIM download, IFC); 10 mm under Miele's 855–920 installed range, size the niche from the spec sheet | ✓ (+ product sheet) |
 | Samsung DW80CG4021SR Dishwasher | Dishwashers | 603.25 × 857.25 × 683 | authored from spec (SketchUp script) | ✓ |
 | Brizo 61363LF Beverage Faucet | Faucets | 88.9 × 246.68 × 162.33 | manufacturer model (brizo.com / BIMsmith) | ✓ |
@@ -44,7 +46,9 @@ name; per-file sources and verification notes in [specs/SOURCES.md](specs/SOURCE
 | Lynx L36TR Grill 36 | Outdoor Cooking | 914.4 × 628.65 × 644.52 | authored from spec (SketchUp script) | ✓ |
 | Lynx LPB Power Burner | Outdoor Cooking | 508 × 282.58 × 658.81 | authored from spec (SketchUp script) | ✓ |
 | Bosch HBLP651UC Double Oven 30 | Ovens | 755 × 1323 × 676 | manufacturer model (bosch-home.com CAD file, SketchUp); origin at the chassis bottom (the cut-out floor), front trim strip 5 mm below | ✓ |
+| Fisher Paykel OB30SDPTDB1 Wall Oven 30 | Ovens | 760 × 690 × 651 | authored from spec (SketchUp script); handle bar and dial taken from Fisher & Paykel's model | ✓ |
 | GE Monogram ZTDX1FPSNSS Double Oven | Ovens | 755.65 × 1300.16 × 706.44 | authored from spec (SketchUp script) | ✓ |
+| LG MK2030NBD Microwave Trim Kit 30 | Ovens | 754.86 × 484.19 × 27.78 | authored from spec (SketchUp script); the trim frame only, without the microwave; window position read from LG's photo | ✓ |
 | Miele H 7580 BP Wall Oven 30 | Ovens | 757 × 727 × 688 | manufacturer model (mieleusa.com CAD/BIM download, IFC) | ✓ |
 | Miele H 7640 BM Speed Oven 24 | Ovens | 595 × 455 × 620.3 | manufacturer model (mieleusa.com CAD/BIM download, IFC) | ✓ |
 | Thermador PO302W Double Oven 30 | Ovens | 755.65 × 1322.39 × 688.98 | authored from spec (SketchUp script) | ✓ |
@@ -57,6 +61,7 @@ name; per-file sources and verification notes in [specs/SOURCES.md](specs/SOURCE
 | Bosch B30IB100SP Refrigerator 30 | Refrigeration | 756 × 2126.66 × 615.38 | manufacturer model (bosch-home.com CAD file, OBJ); panel-ready, no panels or handles | ✓ |
 | Bosch B36CL80ENS Refrigerator 36 | Refrigeration | 910.35 × 1821.65 × 704.61 | manufacturer model (bosch-home.com CAD file, SketchUp), stainless texture applied; size openings from the spec sheet (905 × 1830) | ✓ |
 | Electrolux EI24WC15VS Wine Cooler 24 | Refrigeration | 604.84 × 865.19 × 654.05 | authored from spec (SketchUp script) | ✓ |
+| Fisher Paykel RS36A80J1 N Refrigerator 36 | Refrigeration | 890 × 2028 × 603 | authored from spec (SketchUp script), measured details from Fisher & Paykel's model; panel-ready, no panels or handles | ✓ |
 | Samsung RF70F27SER Refrigerator | Refrigeration | 908.05 × 1778 × 806.45 | authored from spec (SketchUp script) | ✓ |
 | Samsung RF70H30GER Refrigerator | Refrigeration | 911.225 × 1784.35 × 863.6 | authored from spec (SketchUp script) | ✓ |
 | SubZero DEC1850FIL Freezer 18 | Refrigeration | 457.2 × 2133.6 × 609.6 | authored from spec (SketchUp script) | ✓ |

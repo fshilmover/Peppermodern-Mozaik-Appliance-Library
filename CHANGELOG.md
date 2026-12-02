@@ -1,5 +1,63 @@
 # Changelog
 
+## v1.4.17 — 2026-12-02
+
+Five new products: four Fisher & Paykel appliances and an LG microwave trim kit, the library's first products from
+both brands. Fisher & Paykel and LG are the 19th and 20th brands. Every one is built from the manufacturer's printed
+sizes. Fisher & Paykel's own 3D models of the oven, refrigerator and cooktop each miss at least one printed size,
+and Fisher & Paykel publishes only a 2D drawing of the dishwasher, so the models are built by script. Each one's
+Description field (at the top of the Product Editor) says how to set its Elevation.
+
+- **Fisher Paykel OB30SDPTDB1 Wall Oven 30** (Ovens). This is Fisher & Paykel's 30 in Series 9 Minimal built-in
+  single wall oven in black, the version with a control dial.
+  - **Size:** 760 × 690 × 651 mm. The depth runs from the front of the handle to the back of the body: the handle
+    stands 42 mm in front of the door, and the body and control panel run 609 mm behind it.
+  - **Anchor:** the model's origin is the bottom of the oven body, which rests on the floor of the cut-out. Set
+    Elevation to that floor. In a flush install the cabinet face lines up with the door, 42 mm behind the handle.
+  - **Taken from Fisher & Paykel's model:** the handle bar's shape and the dial's size and position, which the data
+    sheet does not print. The dial agrees with the data sheet's front view within 1 mm.
+  - **Fisher & Paykel's model misses the data sheet:** its handle stands 41 mm off the door and is 15.4 mm thick
+    (printed 42 and 16), its body is 675 mm tall (printed 674) and its black trim is 19.64 mm tall (printed 20).
+  - It uses the range appliance type, like the library's other wall ovens, so it sits against the wall in 3D.
+- **Fisher Paykel RS36A80J1 N Refrigerator 36** (Refrigeration). This is Fisher & Paykel's 36 in integrated,
+  panel-ready French door refrigerator freezer: two doors over a freezer drawer.
+  - **Size:** 890 × 2028 × 603 mm, with the feet. The installation guide's table prints 906 mm wide; that is the
+    width of the customer's door panels, which stand 8 mm past each side of the unit.
+  - **Panels and handles:** none are drawn. In a flush install the doors sit one panel thickness, 16 to 19 mm, behind
+    the cabinet face. The model's front is the plane the back of the panels sits on.
+  - **Left out:** the top trim for an 84 in installation.
+  - **Fisher & Paykel's model misses the guide:** its two models are 597 and 598 mm deep (printed 603). The model
+    takes the sizes the guide does not print, such as the grille and hinge blocks, from Fisher & Paykel's model.
+- **Fisher Paykel DW24UT2I2 Dishwasher 24** (Dishwashers). This is Fisher & Paykel's 24 in Series 7 panel-ready
+  tall-tub dishwasher. Fisher & Paykel publishes a 2D drawing of it but no 3D model, so it is built from the
+  installation guide, with the details the guide does not print measured on that drawing.
+  - **Size:** 597 × 857 × 554 mm. It is drawn at the lowest height, 857 mm; the feet raise it to 917 mm. The depth
+    runs from the front of the inner door, where the panel mounts, to the back.
+  - **No panel or handle is drawn.** Add the custom panel, 16 to 25 mm thick, in front of the door. The metal toe
+    kick plate supplied with the dishwasher is drawn.
+  - **Left out:** a 3 mm raised strip on the top front that the drawing shows; it would make the model taller than
+    the printed minimum opening of 857 mm.
+- **Fisher Paykel CI365DTB4 Induction Cooktop 36** (Cooktops + Rangetops). This is Fisher & Paykel's 36 in Series 7
+  Minimal five-zone induction cooktop, which drops into a counter cut-out with its glass on the counter.
+  - **Size:** 899 × 86 × 530 mm. The glass is 899 × 530 mm and stands 6 mm above the counter.
+  - **Anchor:** the model's origin is the countertop top. Its Elevation is preset to 908.05 mm, which assumes a
+    34-1/2 in box and a 1-1/4 in counter build-up, and it snaps to the countertop top when placed. For a flush
+    install, set it 6 mm lower.
+  - **The box under the glass** is the printed 858 × 484 mm body footprint, 80 mm deep. The 80 mm is the printed
+    depth below the counter top including the junction box; most of the body is shallower. Size the cut-out from
+    the spec sheet.
+  - **Fisher & Paykel's model misses the data sheet:** its glass stands 4.8 mm above the counter (printed 6) and it
+    is 99 mm tall overall (printed 86).
+- **LG MK2030NBD Microwave Trim Kit 30** (Ovens). This is LG's 30 in black stainless trim kit, which builds an LG
+  2.0 cu ft countertop microwave into a cabinet. LG publishes no 3D model of it, so it is built from LG's spec sheet.
+  - **Size:** 754.86 × 484.19 × 27.78 mm, the printed 29-23/32 × 19-1/16 × 1-3/32 in. The window is the printed
+    24-39/64 × 12-61/64 in, centred; LG does not print its position, so it was read from LG's photo (within 1/4 in).
+  - **Only the frame is drawn.** The kit fits more than one LG microwave, so none is drawn behind it. The cabinet
+    cut-out is 25-1/2 × 16-3/4 × 19-1/2 in; size it from the spec sheet.
+  - **Anchor:** the model's origin is the bottom edge of the trim. Set Elevation to it; LG's installation guide puts
+    it at least 36 in above the floor. Set Outset to the distance from the wall to the cabinet face. LG does not
+    print how far the frame presses into the opening, so the whole frame is drawn in front of the cabinet face.
+
 ## v1.4.16 — 2026-10-31
 
 Four Wolf ovens are rebuilt from Wolf's spec sheets. Wolf's own 3D models for these ovens miss the sizes Wolf
