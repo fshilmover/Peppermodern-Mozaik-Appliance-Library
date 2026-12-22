@@ -1,6 +1,6 @@
 # Product Manifest
 
-62 products, 11 categories, 20 brands.
+63 products, 11 categories, 21 brands.
 
 Dimensions are the product Width × Height × Depth stored in the `.moz`, in millimeters,
 taken from the manufacturer's spec sheet — or, for a manufacturer's own 3D model, the
@@ -48,6 +48,7 @@ name; per-file sources and verification notes in [specs/SOURCES.md](specs/SOURCE
 | Bosch HBLP651UC Double Oven 30 | Ovens | 755 × 1323 × 676 | manufacturer model (bosch-home.com CAD file, SketchUp); origin at the chassis bottom (the cut-out floor), front trim strip 5 mm below | ✓ |
 | Fisher Paykel OB30SDPTDB1 Wall Oven 30 | Ovens | 760 × 690 × 651 | authored from spec (SketchUp script); handle bar and dial taken from Fisher & Paykel's model | ✓ |
 | GE Monogram ZTDX1FPSNSS Double Oven | Ovens | 755.65 × 1300.16 × 706.44 | authored from spec (SketchUp script) | ✓ |
+| KitchenAid KMBD104G Microwave Drawer 24 | Ovens | 606.42 × 406.4 × 590.55 | authored from spec (SketchUp script); control strip and window scaled from the product photo; front drawn 7/32 in below the opening floor, derived because the guide's printed 3/4 in does not fit | ✓ (+ installation guide) |
 | LG MK2030NBD Microwave Trim Kit 30 | Ovens | 754.86 × 484.19 × 27.78 | authored from spec (SketchUp script); the trim frame only, without the microwave; window position read from LG's photo | ✓ |
 | Miele H 7580 BP Wall Oven 30 | Ovens | 757 × 727 × 688 | manufacturer model (mieleusa.com CAD/BIM download, IFC) | ✓ |
 | Miele H 7640 BM Speed Oven 24 | Ovens | 595 × 455 × 620.3 | manufacturer model (mieleusa.com CAD/BIM download, IFC) | ✓ |

@@ -74,4 +74,5 @@
   <Node Name="Fisher Paykel DW24UT2I2 Dishwasher 24" ID="159" ParentID="19" IsFolder="False" Expanded="False" />
   <Node Name="Fisher Paykel CI365DTB4 Induction Cooktop 36" ID="160" ParentID="11" IsFolder="False" Expanded="False" />
   <Node Name="LG MK2030NBD Microwave Trim Kit 30" ID="161" ParentID="12" IsFolder="False" Expanded="False" />
+  <Node Name="KitchenAid KMBD104G Microwave Drawer 24" ID="162" ParentID="12" IsFolder="False" Expanded="False" />
 </ProductLibrary>

@@ -2,7 +2,7 @@
 
 One row per PDF in this folder. Every file passed the verification gauntlet on
 2026-08-27 (Miele DA 6891 / H 7580 BP rows: 2026-09-17; Bosch, Fulgor range, Miele G 5006 U /
-H 7640 BM rows: 2026-09-28; Thermador PO302W row: 2026-10-11; Bosch B30IB100SP, HBLP651UC, HUI36253UC, NITP660UC, SHV9PCM3N and Electrolux EI24WC15VS rows: 2026-10-28; Wolf DO3050PE and MD30PE rows: 2026-10-31; Fisher Paykel and LG rows: 2026-12-02): real `%PDF` header and the exact model string found in the extracted
+H 7640 BM rows: 2026-09-28; Thermador PO302W row: 2026-10-11; Bosch B30IB100SP, HBLP651UC, HUI36253UC, NITP660UC, SHV9PCM3N and Electrolux EI24WC15VS rows: 2026-10-28; Wolf DO3050PE and MD30PE rows: 2026-10-31; Fisher Paykel and LG rows: 2026-12-02; KitchenAid rows: 2026-12-22): real `%PDF` header and the exact model string found in the extracted
 text — except the two Lynx CAD drawings (no text layer), which were verified
 visually and are byte-identical to the copies the shop already build-validated.
 "Shop archive" files were collected from Peppermodern's own job records, where
@@ -39,6 +39,8 @@ removed on request ([open an issue](../../../issues)).
 | Fulgor F6IRT485GS1 Rangetop 48.pdf | verified (model-exact) | shop archive; Fulgor Milano official data sheet | matched 'F6IRT485GS1' in extracted text |
 | Fulgor F6PGR304S2 Range 30.pdf | verified (model-exact) | https://www.fulgor-milano.com/sites/default/files/2021-06/F6PGR304S2%20-%20DS.pdf (retrieved from the Internet Archive copy, complete: 857,026 bytes = origin size) | Fulgor Milano data sheet (2021-06), Sofia 600 Series 30" all-gas pro range; dimension table and iso on p. 2; matched 'F6PGR304S2' in extracted text |
 | GE Monogram ZTDX1FPSNSS Double Oven.pdf | verified (model-exact) | shop archive; GE-authored spec PDF (retailer-hosted; GE/Monogram sites block direct fetch) | matched 'ZTDX1FPSNSS' in extracted text |
+| KitchenAid KMBD104G Microwave Drawer 24 (installation guide).pdf | verified (document number W11103357 rev B) | https://assets.ajmadison.com/ajmadison/itemdocs/installation-instruction-w11103357-revB.pdf | KitchenAid installation guide for the 24 in microwave drawer, linked by the dealer for KMBD104G; the guide does not print the model number; opening sizes on p. 5 |
+| KitchenAid KMBD104G Microwave Drawer 24.pdf | verified (model-exact) | https://static.pcrichard.com/docs/KMBD104GSS_Specifications-Sheet_01.pdf | KitchenAid spec sheet KMBD104GSpecSheetV01, dealer copy; matched 'KMBD104G' in extracted text |
 | Kohler K-26071-LA Tub 60.pdf | verified (model-exact) | techcomm.kohler.com/techcomm/pdf/K-26071-LA_spec_US-CA_Kohler_en.pdf | matched 'K-26071-LA' in extracted text |
 | Kohler K-2882 Undermount Lav.pdf | verified (model-exact) | techcomm.kohler.com/techcomm/pdf/K-2882_spec_US-CA_Kohler_en.pdf | matched 'K-2882' in extracted text |
 | Kohler K-8998 P-Trap.pdf | verified (model-exact) | techcomm.kohler.com/techcomm/pdf/K-8998_spec_US-CA_Kohler_en.pdf | Kohler spec sheet "Adjustable P-trap with tubing outlet, 1-1/4 in x 1-1/4 in", dimensioned drawing on p. 3; matched 'K-8998' in extracted text |

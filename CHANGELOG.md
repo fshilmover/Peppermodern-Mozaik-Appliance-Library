@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.4.18 — 2026-12-22
+
+One new product, the library's first from KitchenAid, its 21st brand. It is built by script from KitchenAid's printed
+sizes.
+
+- **KitchenAid KMBD104G Microwave Drawer 24** (Ovens). This is KitchenAid's 24 in under-counter microwave drawer.
+  - **Size:** 606 × 406 × 591 mm (23-7/8 × 16 × 23-1/4 in). The front stands 39 mm proud of the cabinet face.
+  - **Opening:** 22-1/8 in wide × 15-9/16 in high × 24 in deep minimum, from the installation guide in `specs/`.
+  - **Anchor:** the model's origin is the bottom of the oven body, which rests on the floor of the opening. Set
+    Elevation to that floor.
+  - **Leave room below the front:** the installation guide says to allow a 3/4 in overlap below the opening. That
+    cannot be the real overlap, because it would need a front taller than the printed 16 in. The model draws the
+    front 7/32 in below the opening floor, worked out from the guide's other sizes; the possible range is 0 to
+    7/16 in. Keep the guide's 3/4 in clear, or measure the unit.
+  - **Depth:** the spec sheet prints 23-1/4 in overall, which the model uses. The installation guide's drawing
+    implies about 25 in. Keep the full 24 in opening depth behind the cabinet face.
+  - **Scaled from the product photo:** the control strip, window and display, within 1/4 in.
+  - **Left out:** the mounting flange, badge, control legends, drawer box and power cord.
+  - It uses the range appliance type, like the library's other ovens, so it sits against the wall in 3D.
+
 ## v1.4.17 — 2026-12-02
 
 Five new products: four Fisher & Paykel appliances and an LG microwave trim kit, the library's first products from
