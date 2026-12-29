@@ -1,5 +1,29 @@
 # Changelog
 
+## v1.4.19 — 2026-12-29
+
+One new product, the library's first from NOZLOO, its 22nd brand, and its first apron-front sink. NOZLOO publishes
+no 3D or CAD file, so the model is built by script from NOZLOO's printed sizes only.
+
+- **NOZLOO NZ-105W3020 Farmhouse Sink 30** (Sinks). This is NOZLOO's 30 in apron-front fireclay workstation sink,
+  for a 33 in minimum base cabinet.
+  - **Size:** 762 × 254 × 508 mm (30 × 10 × 20 in). The bowl opening is 27-13/16 × 18-1/16 in and 8-7/8 in deep,
+    as printed.
+  - **Anchor:** the model's origin is the top of the rim. The sink rests on a platform in the cabinet with its rim
+    against the countertop underside, so it snaps to the countertop underside like the library's undermount sinks.
+    The apron is the product's front.
+  - **Left out, because NOZLOO does not dimension them:** the apron's groove (the apron is drawn smooth, its other
+    face), the drain hole (printed only as right-offset), the ledge rails, the corner radii and the inner wall taper.
+    The inner walls are drawn straight and the floor flat at the printed bowl depth.
+  - **NOZLOO's sizes do not quite agree:** the printed inner sizes leave walls of 1-3/32 in at the ends and 31/32 in
+    front and back, against a printed 1 in nominal wall. The model uses the printed inner sizes, centred. Both
+    differences are inside NOZLOO's printed ±1/8 in fireclay tolerance.
+  - **Size the cabinet and the countertop from the delivered sink.** NOZLOO says to use the sink itself as the
+    template.
+  - **Placing it:** set the Outset so the apron face sits flush with the doors or just proud of them. Mozaik does
+    not notch the countertop for an apron sink; the notch is a manual shape edit, as for any apron sink.
+  - Other configurations, such as the grooved apron, can be requested at peppermodern.com/resources.
+
 ## v1.4.18 — 2026-12-22
 
 One new product, the library's first from KitchenAid, its 21st brand. It is built by script from KitchenAid's printed

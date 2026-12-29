@@ -2,7 +2,7 @@
 
 One row per PDF in this folder. Every file passed the verification gauntlet on
 2026-08-27 (Miele DA 6891 / H 7580 BP rows: 2026-09-17; Bosch, Fulgor range, Miele G 5006 U /
-H 7640 BM rows: 2026-09-28; Thermador PO302W row: 2026-10-11; Bosch B30IB100SP, HBLP651UC, HUI36253UC, NITP660UC, SHV9PCM3N and Electrolux EI24WC15VS rows: 2026-10-28; Wolf DO3050PE and MD30PE rows: 2026-10-31; Fisher Paykel and LG rows: 2026-12-02; KitchenAid rows: 2026-12-22): real `%PDF` header and the exact model string found in the extracted
+H 7640 BM rows: 2026-09-28; Thermador PO302W row: 2026-10-11; Bosch B30IB100SP, HBLP651UC, HUI36253UC, NITP660UC, SHV9PCM3N and Electrolux EI24WC15VS rows: 2026-10-28; Wolf DO3050PE and MD30PE rows: 2026-10-31; Fisher Paykel and LG rows: 2026-12-02; KitchenAid rows: 2026-12-22; NOZLOO row: 2026-12-29): real `%PDF` header and the exact model string found in the extracted
 text — except the two Lynx CAD drawings (no text layer), which were verified
 visually and are byte-identical to the copies the shop already build-validated.
 "Shop archive" files were collected from Peppermodern's own job records, where
@@ -55,6 +55,7 @@ removed on request ([open an issue](../../../issues)).
 | Miele G 5006 U Dishwasher 24 (product sheet).pdf | verified (model-exact) | https://media.miele.com/downloads/n-/ca/FS_11588450_CAE_CA-en-CA.pdf | Miele product sheet for material no. 11588450 (G 5006 U Active, CleanTouch Steel); matched 'G 5006 U' in extracted text |
 | Miele H 7580 BP Wall Oven 30.pdf | verified (model-exact) | https://media.miele.com/downloads/n-/us/FS_11805540_USE_US-en-US.pdf | Miele US product sheet for material no. 11805540 (EDST/CLST), PDF title "H7580BP USA EDST/CLST 120/240/60"; proud + flush-inset installation drawings on p. 4; matched 'H 7580 BP' in extracted text |
 | Miele H 7640 BM Speed Oven 24.pdf | verified (model-exact) | https://media.miele.com/downloads/n-/us/FS_11804600_USE_US-en-US.pdf | Miele US product sheet for material no. 11804600 (EDST/CLST), PDF title "H7640BM USA EDST/CLST 120/240/60"; 24" (450S) proud, flush-inset and combination installation drawings pp. 6–8; matched 'H 7640 BM' in extracted text |
+| NOZLOO NZ-105W3020 Farmhouse Sink 30.pdf | verified (model-exact) | https://cdn.shopify.com/s/files/1/0802/1799/7549/files/NOZLOO-NZ-105W3020-Spec-Sheet_2b27c0dc-d60a-4b6f-9415-d2f668ed913b.pdf | NOZLOO spec sheet Rev. 2026-10-08, served from nozloo.com's own Shopify store; top view, section view and size table on p. 1; matched 'NZ-105W3020' in extracted text |
 | Pfister GT529-BIB Brislin.pdf | verified (model-exact) | shop archive; Pfister spec submittal (pfisterstorage blob) | matched 'GT529-BIB' in extracted text |
 | Pfister GT72-TNTBG Tenet.pdf | verified (model-exact) | shop archive; Pfister spec submittal (pfisterstorage blob), finishes incl. TNTBG | matched 'GT72-TNT' in extracted text |
 | Pfister LG42-PFM0BG Pfirst Modern.pdf | verified (model-exact) | shop archive; Pfister spec submittal (pfisterstorage blob) | matched 'LG42-PFM0' in extracted text |
